@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
-cp /app/* /data/
+cp -r /app/* /data/
 ./data/start.sh
